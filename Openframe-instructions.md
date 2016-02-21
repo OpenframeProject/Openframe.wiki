@@ -1,10 +1,8 @@
-# Openframe instructions
 
-[TOC]
 
 ## 1. Create a user account
 
-To create a new user account go to [openframe.io/new-account](http://openframe.io/new-account)
+Go to [openframe.io/new-account](http://openframe.io/new-account) to create a new user account.
 
 
 ## 2. Setup a frame
@@ -66,3 +64,67 @@ After installing Node.js, copy to /usr/local:
 
 And setup the permissions for npm to work globally:  
 `sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}`
+
+
+### Install Openframe
+
+You should now be able to install Openframe! 
+
+`npm install -g openframe`
+
+The installation might take quite some time since it will be upgrading a number of packages.
+
+
+### Frame configuration [optional]
+
+##### Change the rotation of the display
+
+Most displays are landscape by default. To use a portrait orientation, edit the Raspberry Pi configuration file:
+
+`sudo nano /boot/config.txt`
+
+and add at the end:
+
+```
+display_rotate=1
+```
+
+This will rotate the display by 90° counterclockwise. Use `2` for 180°, or `3` for 270°.
+
+
+##### Add a timer
+
+If you want your frame to go to sleep at certain hours, edit crontab:
+
+`crontab -e`
+
+and add at the end of the file:
+
+```
+00 23 * * * vcgencmd display_power 0   
+30 7 * * * vcgencmd display_power 1
+```
+
+This will turn OFF the display of the frame at 23:00, and turn it ON at 7:30 in the morning. Change the values for different times. [Learn more](http://www.adminschoice.com/crontab-quick-reference) about crontab to setup different timer for different days of the week.
+
+
+### Start the frame
+
+Ready? Just type:
+
+`openframe`
+
+If it's the first time you start the frame, it will ask you for your username, password and a name for this frame.
+
+You're now ready to start displaying artwork!
+	
+
+
+## 3. Display artwork
+
+To send artwork to your frame:
+* Go to [openframe.io/username](http://openframe.io/username)
+* Add artwork to your collection by clicking the '+' button. Then click the arrow button to push the artwork to your frame.
+* You can also push artwork from the Stream - artwork uploaded by other users.
+
+
