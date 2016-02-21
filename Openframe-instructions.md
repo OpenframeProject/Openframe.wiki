@@ -1,10 +1,15 @@
 
-
+  
 ## 1. Create a user account
 
 Go to [openframe.io/new-account](http://openframe.io/new-account) to create a new user account.
+  
+  
+   
+     
+       
 
-
+  
 ## 2. Setup a frame
 
 Although technically it can run on any computer, Openframe is developed for the Raspberry Pi.
@@ -21,7 +26,7 @@ Although technically it can run on any computer, Openframe is developed for the 
 If you're looking for a starter pack, this would work well: [Starter pack](http://www.amazon.com/Vilros-Raspberry-Complete-Quad-Core-Accessories/dp/B010MMIIJK/ref=sr_1_20?s=pc&ie=UTF8&qid=1455666918&sr=1-20&keywords=raspberry+pi+2)
 
 
-### Initial setup
+### 2.1 Initial setup
 
 1. Insert the SD card, WiFi dongle, and connect the monitor, keyboard and mouse.
 2. Plug in the Pi, and follow the directions on screen, selecting Rasbian.
@@ -32,14 +37,14 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 7. When the Pi reboots, login with the root user (`pi`) and password (`raspberry`, unless you changed it).
 
 
-### Setup WiFi
+### 2.2 Setup WiFi
 
 1. After you're logged in at the command line, we'll start up the GUI in order to configure WiFi. At the command line type `startx` to launch the GUI.
 2. Once the GUI is open, click the network icon in the upper right-hand corner, and select your WiFi network. Enter the password at the prompt, and connect.
 3. Assuming the WiFi has connected successfully, click 'Menu' on the upper left and select 'Shutdown', then select the 'Logout' option, and press 'Ok'.
 
 
-### Install Node.js
+### 2.3 Install Node.js
 
 Download Node.js source:  
 ##### For Raspberry Pi 2 Model B
@@ -66,7 +71,7 @@ And setup the permissions for npm to work globally:
 `sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}`
 
 
-### Install Openframe
+### 2.4 Install Openframe
 
 You should now be able to install Openframe! 
 
@@ -75,9 +80,9 @@ You should now be able to install Openframe!
 The installation might take quite some time since it will be upgrading a number of packages.
 
 
-### Frame configuration [optional]
+### 2.5 Frame configuration [optional]
 
-##### Change the rotation of the display
+#### Change the rotation of the display
 
 Most displays are landscape by default. To use a portrait orientation, edit the Raspberry Pi configuration file:
 
@@ -92,7 +97,7 @@ display_rotate=1
 This will rotate the display by 90° counterclockwise. Use `2` for 180°, or `3` for 270°.
 
 
-##### Add a timer
+#### Add a timer
 
 If you want your frame to go to sleep at certain hours, edit crontab:
 
@@ -108,7 +113,7 @@ and add at the end of the file:
 This will turn OFF the display of the frame at 23:00, and turn it ON at 7:30 in the morning. Change the values for different times. [Learn more](http://www.adminschoice.com/crontab-quick-reference) about crontab to setup different timer for different days of the week.
 
 
-### Start the frame
+### 2.6 Start the frame
 
 Ready? Just type:
 
@@ -123,7 +128,7 @@ You're now ready to start displaying artwork!
 ## 3. Display artwork
 
 To send artwork to your frame:
-* Go to [openframe.io/username](http://openframe.io/username)
+* Go to [openframe.io](http://openframe.io) and login. Once you're logged in, you can go directly to your page at `openframe.io/your_username`
 * Add artwork to your collection by clicking the '+' button. Then click the arrow button to push the artwork to your frame.
 * You can also push artwork from the Stream - artwork uploaded by other users.
 
