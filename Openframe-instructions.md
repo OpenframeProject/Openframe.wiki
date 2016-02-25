@@ -135,7 +135,26 @@ Openframe currently supports three types of formats:
 * Shaders
 * (GIF's work, but not smoothly)
 
-If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can [create an extension](https://github.com/OpenframeProject/Openframe/wiki/Openframe-instructions#4-extensions) to support this new format.
+If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can [create an extension](https://github.com/OpenframeProject/Openframe/wiki/Openframe-instructions#4-extensions) to support this new format. 
+
+### Stream
+
+Stream is a public collection of artwork that people has posted with the label *public*.
+
+### Collection
+
+Collection displays artwork
+
+
+#### Adding artwork to collection
+
+##### 3.2 Public / Private
+
+When adding new artwork, you can set it to be *public* or *private* (default):
+* Public: it will be displayed in the Stream
+
+### 3.3 Rights
+
 
 
 ## 4. Extensions
