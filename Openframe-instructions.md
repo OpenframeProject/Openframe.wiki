@@ -149,9 +149,9 @@ The Collection contains artwork that you've **added**, or you've **liked** from 
 
 Artwork added to Openframe requires an author, name, a URL where the artwork is hosted, and a URL for a preview (suggested width = 310px).
 
-When adding new artwork, you can set it to be **private** (default) or **public**:
-* Private: it will be added to your collection.
-* Public: it will be added your Collection and to the Stream, everyone with a frame will be able to display it.
+When adding new artwork, you can set it to be private (default) or public:
+* **Private**: it will be added to your collection.
+* **Public**: it will be added your Collection and to the Stream, everyone with a frame will be able to display it.
 
 ### 3.3 Rights
 
