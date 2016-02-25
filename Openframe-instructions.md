@@ -135,10 +135,26 @@ Openframe currently supports three types of formats:
 * Shaders
 * (GIF's work, but not smoothly)
 
-If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can create an extension to support this new format.
+If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can [create an extension](https://github.com/OpenframeProject/Openframe/wiki/Openframe-instructions#4-extensions) to support this new format.
 
 
 ## 4. Extensions
+
+Openframe provides a baseline functionality that can be extended with extensions. An extension (or plugin) may be created to support a new artwork format, to add interactivity to the frame, etc.
+
+```
+extensions
+(existing)
+          /images (installed by default, displays image-based artwork)
+          /websites (installed by default, displays web-based artwork)
+          /shaders (installed by default, displays shader-based artwork)
+          /GPIO (supports GPIO pin communication for the frame and artwork)
+          /single-button-interface (user interface for the frame)
+(potential)
+          /light-sensor (adjusts display brightness)
+          /openframeworks (displays OF-based artwork)
+          /etc
+```
 
 ### 4.1 Types of extensions
 
@@ -146,7 +162,7 @@ If you'd like to add artwork with a different format (Processing, OpenFrameworks
 	
 #### Hardware
 
-Adding interactivity for the artwork, or for the frame.
+Enabling interactivity for the artwork, or for the frame.
 
 ##### Example of GPIO + Single button interface?
 
