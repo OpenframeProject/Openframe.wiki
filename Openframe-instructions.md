@@ -136,25 +136,28 @@ Openframe currently supports three types of formats:
 
 If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can [create an extension](https://github.com/OpenframeProject/Openframe/wiki/Openframe-instructions#4-extensions) to support this new format. 
 
-### Stream
+### 3.2 The Stream
 
-Stream is a public collection of artwork that people has posted with the label *public*.
+The Stream is a public repository of artwork that people has posted with the label **public**. You can **like** artwork from the Stream to add it to your Collection.
 
-### Collection
+### 3.3 The Collection
 
-Collection displays artwork
+The Collection contains artwork that you've **added**, or you've **liked** from the Stream.
 
 
-#### Adding artwork to collection
+#### Adding artwork to the Collection
 
-##### 3.2 Public / Private
+Artwork added to Openframe requires an author, name, a URL where the artwork is hosted, and a URL for a preview (suggested width = 310px).
 
-When adding new artwork, you can set it to be *public* or *private* (default):
-* Public: it will be displayed in the Stream
+When adding new artwork, you can set it to be **private** (default) or **public**:
+* Private: it will be added to your collection.
+* Public: it will be added your Collection and to the Stream, everyone with a frame will be able to display it.
 
 ### 3.3 Rights
 
+Openframe doesn't store any artwork. Frames fetch artwork directly form the provided URL each time it's required to display it. Make sure you have the rights to the artwork you add and display using Openframe.
 
+The artwork will be available as long as the content in the URL is available.
 
 ## 4. Extensions
 
