@@ -130,9 +130,9 @@ You're now ready to start displaying artwork!
 
 Openframe currently supports three types of formats:  
 * Images (PNG, JPG, JPEG)
+* GIF's
 * Websites
 * Shaders
-* (GIF's work, but not smoothly)
 
 If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can [create an extension](https://github.com/OpenframeProject/Openframe/wiki/Openframe-instructions#4-extensions) to support this new format. 
 
@@ -167,6 +167,7 @@ Openframe provides a baseline functionality that can be extended with extensions
 extensions
 (existing)
           /images (installed by default, displays image-based artwork)
+          /gifs (installed by default, displays gif-based artwork)
           /websites (installed by default, displays web-based artwork)
           /shaders (installed by default, displays shader-based artwork)
           /GPIO (supports GPIO pin communication for the frame and artwork)
