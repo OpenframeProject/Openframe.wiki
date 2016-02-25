@@ -139,3 +139,21 @@ If you'd like to add artwork with a different format (Processing, OpenFrameworks
 
 
 ## 4. Extensions
+
+### 4.1 Types of extensions
+
+#### Artwork formats
+	
+#### Hardware
+
+Adding interactivity for the artwork, or for the frame.
+
+##### Example of GPIO + Single button interface?
+
+#### Frame functionality
+
+##### Example?
+
+### 4.1 How to install an extension
+
+### 4.2 How to create an extension
