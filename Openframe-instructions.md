@@ -195,3 +195,5 @@ Enabling interactivity for the artwork, or for the frame.
 ### 4.1 How to install an extension
 
 ### 4.2 How to create an extension
+
+See this [extension example](https://github.com/OpenframeProject/Openframe-ExtensionExample) repository to learn about creating an extension for Openframe.
