@@ -186,14 +186,14 @@ extensions
 
 Enabling interactivity for the artwork, or for the frame.
 
-##### Example of GPIO + Single button interface?
+##### Link to example of GPIO + Single button interface?
 
 #### Frame functionality
 
-##### Example?
+##### Link to example?
 
 ### 4.1 How to install an extension
 
 ### 4.2 How to create an extension
 
-See this [extension example](https://github.com/OpenframeProject/Openframe-ExtensionExample) repository to learn about creating an extension for Openframe.
+See this [Openframe extension example](https://github.com/OpenframeProject/Openframe-ExtensionExample to learn about creating an extension for Openframe.
