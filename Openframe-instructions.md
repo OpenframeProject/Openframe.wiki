@@ -1,4 +1,4 @@
-> Friendly disclaimer: This project is under active development; we cannot promise everything will work 100%. Feedback and pull request are welcome :)
+> Friendly disclaimer: This project is under active development; we cannot promise everything will work 100%. Feedback and pull requests are welcome :)
 
 ## 1. Create a user account
 
