@@ -140,7 +140,7 @@ If you'd like to add artwork with a different format (Processing, OpenFrameworks
 
 ### 3.2 The Stream
 
-The Stream is a public repository of artwork that people has posted with the label **public**. You can **like** artwork from the Stream to add it to your Collection.
+The Stream is a public repository of artwork that people has posted with the label **public**. You can **like** artwork from the Stream to add it to your Collection. Click the like button again to remove it.
 
 ### 3.3 The Collection
 
@@ -199,3 +199,11 @@ Enabling interactivity for the artwork, or for the frame.
 ### 4.2 How to create an extension
 
 See this [Openframe extension example](https://github.com/OpenframeProject/Openframe-ExtensionExample) to learn about creating an extension for Openframe.
+
+
+## 5. Other
+
+### 5.1 Adding a manager to a frame you own
+
+If you're a frame *owner* (i.e. you've created it using your username) you can add other users as *managers*. Managers will see another frame in their list of frames, and will be able to push artwork to it. They cannot edit the frame settings or delete it.
+
