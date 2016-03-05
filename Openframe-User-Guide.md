@@ -124,8 +124,8 @@ You're now ready to start displaying artwork!
 
 **Quick guide** to send artwork to your frame:
 * Go to [openframe.io](http://openframe.io) and login.
-* Add artwork to your collection by clicking the '+' button. Then click the arrow button to push the artwork to your frame.
-* You can also push artwork from the Stream—artwork uploaded by other users.
+* Under the tab Collection, click the button *Add artwork* to add artwork to your collection by clicking. Then click the arrow button to push the artwork to your frame.
+* You can also push artwork from the Stream (artwork uploaded by other users).
 
 
 ### 3.1 Formats
