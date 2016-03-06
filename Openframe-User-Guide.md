@@ -72,7 +72,6 @@ Type on terminal:
 `sudo apt-get install x11-xserver-utils`
 
 Then `cd /home/pi` and `touch .xinitrc`.
-```
 
 Edit the .xinitrc file by typing `nano .xinitrc`, and add these three lines:
 ```
