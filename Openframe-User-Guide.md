@@ -25,7 +25,7 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 
 1. Insert the SD card, WiFi dongle, and connect the monitor, keyboard and mouse.
 2. Plug in the Pi, and follow the directions on screen, selecting Rasbian.
-3. Once the installation finishes, the Pi will reboot and open to the configuration screen.
+3. Once the installation finishes, the Pi will reboot and open to the configuration screen. If you're with a RPi 3, find terminal in the Menu and type `sudo raspi-config`.
 4. Select your timezone in Internationalisation Options > Change Timezone
 5. If you wish, change your password (the default password is raspberry)
 6. Select 'Finish', then 'Yes' when it asks about rebooting.
