@@ -124,7 +124,7 @@ and add at the end of the file:
 This will turn OFF the display of the frame at 23:00, and turn it ON at 7:30 in the morning. Change the values for different times. [Learn more](http://www.adminschoice.com/crontab-quick-reference) about crontab to setup different timer for different days of the week.
 
 
-### 2.6 Start the frame
+### 2.7 Start the frame
 
 Ready? Just type:
 
