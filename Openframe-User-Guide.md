@@ -80,7 +80,7 @@ xset -dpms
 xset s noblank 
 ```
 
-Do 'Ctrl+X' and then 'Y' to save the changes.
+Save the file by doing 'Ctrl+X', then 'Y' and 'Enter' to save the changes.
 
 ### 2.5 Install Openframe
 
