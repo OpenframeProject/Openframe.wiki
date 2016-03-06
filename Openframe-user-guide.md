@@ -187,36 +187,27 @@ Openframe provides a baseline functionality that can be extended with extensions
 extensions
 (existing)
           /images (installed by default, displays image-based artwork)
-          /gifs (installed by default, displays gif-based artwork)
           /websites (installed by default, displays web-based artwork)
           /shaders (installed by default, displays shader-based artwork)
+(coming soon)
+          /gifs (installed by default, displays gif-based artwork)
           /GPIO (supports GPIO pin communication for the frame and artwork)
           /single-button-interface (user interface for the frame)
-(potential)
+(other ideas)
           /light-sensor (adjusts display brightness)
           /openframeworks (displays OF-based artwork)
           /etc
 ```
 
-### 4.1 Types of extensions
+### 4.1 How to install an extension
 
-#### Artwork formats
-	
-#### Hardware
+> Documentation coming soon!
 
-Enabling interactivity for the artwork, or for the frame.
+### 4.2 How to create an extension
 
-##### Link to example of GPIO + Single button interface?
+> Documentation coming soon!
 
-#### Frame functionality
-
-##### Link to example?
-
-### 4.2 How to install an extension
-
-### 4.3 How to create an extension
-
-See this [Openframe extension example](https://github.com/OpenframeProject/Openframe-ExtensionExample) to learn about creating an extension for Openframe.
+See this [Openframe extension example](https://github.com/OpenframeProject/Openframe-ExtensionExample) for a bit more info about creating an extension for Openframe.
 
 
 ## 5. Other
