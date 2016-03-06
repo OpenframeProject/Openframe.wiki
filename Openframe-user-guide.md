@@ -181,7 +181,7 @@ The artwork will be available as long as the content in the URL is available.
 
 ## 4. Extensions
 
-Openframe provides a baseline functionality that can be extended with extensions. An extension (or plugin) may be created to support a new artwork format, to add interactivity to the frame, etc.
+Openframe provides a baseline functionality that can be extended with extensions. An extension (aka plugin) may be created to support a new artwork format, to add interactivity to the frame, etc.
 
 ```
 extensions
