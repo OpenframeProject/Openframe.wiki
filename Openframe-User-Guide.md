@@ -91,7 +91,7 @@ You should now be able to install Openframe!
 The installation might take quite some time since it will be upgrading a number of packages.
 
 
-### 2.6 Frame configuration [optional]
+### 2.6 Frame configuration (optional)
 
 #### Change the rotation of the display
 
