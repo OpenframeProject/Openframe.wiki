@@ -66,8 +66,29 @@ After installing Node.js, copy to /usr/local:
 And setup the permissions for npm to work globally:  
 `sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}`
 
+### 2.4 Disable screensaver
 
-### 2.4 Install Openframe
+Type on terminal: 
+`sudo apt-get install x11-xserver-utils`
+
+Then:  
+```
+cd /home/pi 
+touch .xinitrc
+```
+
+Edit the .xinitrc file by typing:
+`nano .xinitrc`
+
+And add these three lines:
+```
+xset s off 
+xset -dpms 
+xset s noblank 
+```
+
+
+### 2.5 Install Openframe
 
 You should now be able to install Openframe! 
 
@@ -76,7 +97,7 @@ You should now be able to install Openframe!
 The installation might take quite some time since it will be upgrading a number of packages.
 
 
-### 2.5 Frame configuration [optional]
+### 2.6 Frame configuration [optional]
 
 #### Change the rotation of the display
 
@@ -207,4 +228,3 @@ See this [Openframe extension example](https://github.com/OpenframeProject/Openf
 ### 5.1 Adding a manager to a frame you own
 
 If you're a frame *owner* (i.e. you've created it using your username) you can add other users as *managers*. Managers will see another frame in their list of frames, and will be able to push artwork to it. They cannot edit the frame settings or delete it.
-
