@@ -143,6 +143,8 @@ You're now ready to start displaying artwork!
 * Under the tab Collection, click the button *Add artwork* to add artwork to your collection by clicking. Then click the arrow button to push the artwork to your frame.
 * You can also push artwork from the Stream (artwork uploaded by other users).
 
+(If you'll be using your phone, we recommend [adding the website to your homescreen](http://lifehacker.com/5809338/add-web-site-bookmarks-to-your-iphones-homescreen).
+
 
 ### 3.1 Formats
 
