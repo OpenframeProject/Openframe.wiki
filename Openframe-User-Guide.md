@@ -71,22 +71,17 @@ And setup the permissions for npm to work globally:
 Type on terminal: 
 `sudo apt-get install x11-xserver-utils`
 
-Then:  
-```
-cd /home/pi 
-touch .xinitrc
+Then `cd /home/pi` and `touch .xinitrc`.
 ```
 
-Edit the .xinitrc file by typing:
-`nano .xinitrc`
-
-And add these three lines:
+Edit the .xinitrc file by typing `nano .xinitrc`, and add these three lines:
 ```
 xset s off 
 xset -dpms 
 xset s noblank 
 ```
 
+Do 'Ctrl+X' and then 'Y' to save the changes.
 
 ### 2.5 Install Openframe
 
