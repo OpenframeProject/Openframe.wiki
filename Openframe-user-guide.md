@@ -2,7 +2,7 @@
 
 ## 1. Create a user account
 
-Go to [openframe.io/new-account](http://openframe.io/new-account) to create a new user account.
+Go to [openframe.io/create-account](http://openframe.io/create-account) to create a new user account.
  
   
 ## 2. Setup a frame
