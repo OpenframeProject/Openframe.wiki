@@ -154,7 +154,7 @@ Openframe currently supports three types of formats:
 * Websites
 * Shaders
 
-If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can [create an extension](https://github.com/OpenframeProject/Openframe/wiki/Openframe-instructions#4-extensions) to support this new format. 
+If you'd like to add artwork with a different format (Processing, OpenFrameworks, etc.) you can [create an extension](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#42-how-to-create-an-extension) to support this new format. 
 
 ### 3.2 The Stream
 
