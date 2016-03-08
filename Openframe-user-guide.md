@@ -25,8 +25,8 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 
 1. Insert the SD card, WiFi dongle, and connect the monitor, keyboard and mouse.
 2. Plug in the Pi, and follow the directions on screen, selecting Rasbian.
-3a. Once the installation finishes, the Pi will reboot and open to the configuration screen.
-3b. If your RPi booted to Desktop, find Terminal in the Menu and type `sudo raspi-config` to access the configuration screen. We recommend booting the RPi to terminal: Select 'Boot Options' and select 'B2 Console Autologin'.
+  1. Once the installation finishes, the Pi will reboot and open to the configuration screen.
+  2. If your RPi booted to Desktop, find Terminal in the Menu and type `sudo raspi-config` to access the configuration screen. We recommend booting the RPi to terminal: Select 'Boot Options' and select 'B2 Console Autologin'.
 4. Select your timezone in Internationalisation Options > Change Timezone
 5. If you wish, change your password (the default password is raspberry)
 6. Select 'Finish', then 'Yes' when it asks about rebooting.
