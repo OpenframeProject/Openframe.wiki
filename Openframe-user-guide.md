@@ -45,7 +45,7 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 
 In the command line, type: `bash -c “$(curl http://openframe.io/install.sh)"` 
 
-The installation takes around 10-15 minutes.
+The installation takes around 10-15 minutes. Follow the instructions at the end of the installation, you may need to restart the RPi.
 
 
 ### 2.2 Start the frame
@@ -58,8 +58,8 @@ If it's the first time you start the frame, it will ask you for your username, p
 
 You're now ready to start displaying artwork!
 
-(to go back to Terminal, do Ctrl+C.)  
-(we recommend setting a timer so the frame goes to sleep at night. See how [here](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#51-add-a-timer))
+(While Openframe is running, you can exit with Ctrl+C.)  
+(We recommend setting a timer so the frame goes to sleep at night. See how [here](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#51-add-a-timer))
 	
 
 ## 3. Display artwork
@@ -78,7 +78,6 @@ You're now ready to start displaying artwork!
 
 Openframe currently supports three types of formats:  
 * Images (PNG, JPG, JPEG)
-* GIF's
 * Websites
 * Shaders
 
@@ -86,7 +85,7 @@ If you'd like to add artwork with a different format (Processing, OpenFrameworks
 
 ### 3.2 The Stream
 
-The Stream is a public repository of artwork that people has posted with the label **public**. You can **like** artwork from the Stream to add it to your Collection. Click the like button again to remove it.
+The Stream is a public repository of artwork that people have posted with the label **public**. You can **like** artwork from the Stream to add it to your Collection. Click the like button again to remove it.
 
 ### 3.3 The Collection
 
@@ -155,7 +154,7 @@ and add at the end of the file:
 
 This will turn OFF the display of the frame at 23:00, and turn it ON at 7:30 in the morning. Change the values for different times. [Learn more](http://www.adminschoice.com/crontab-quick-reference) about crontab to setup different timer for different days of the week.
 
-5.2 Change the rotation of the display
+### 5.2 Change the rotation of the display
 
 If you want to change the orientation from what has been set during the installation, edit the Raspberry Pi configuration file:
 
