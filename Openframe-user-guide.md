@@ -7,7 +7,7 @@ Go to [openframe.io/create-account](http://openframe.io/create-account) to creat
   
 ## 2. Setup a frame
 
-Although technically it can run on any computer, Openframe is developed for the Raspberry Pi.
+Although technically it can run on any computer, Openframe is developed for the Raspberry Pi. If you already have a Raspberry Pi with Noobs installed and WiFi connected, jump to step [2.1 Install Openframe](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#21-install-openframe).
 
 ##### Requirements
 
@@ -21,7 +21,7 @@ Although technically it can run on any computer, Openframe is developed for the 
 If you're looking for a starter pack, this would work well: [Starter pack](http://www.amazon.com/Vilros-Raspberry-Complete-Quad-Core-Accessories/dp/B010MMIIJK/ref=sr_1_20?s=pc&ie=UTF8&qid=1455666918&sr=1-20&keywords=raspberry+pi+2)
 
 
-### 2.1 Initial setup
+### 2.0 Initial setup
 
 1. Insert the SD card, WiFi dongle, and connect the monitor, keyboard and mouse.
 2. Plug in the Pi, and follow the directions on screen, selecting Rasbian.
@@ -33,98 +33,20 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 7. When the Pi reboots, login with the root user (`pi`) and password (`raspberry`, unless you changed it).
 
 
-### 2.2 Setup WiFi
+##### Setup WiFi
 
 1. After you're logged in at the command line, we'll start up the GUI in order to configure WiFi. At the command line type `startx` to launch the GUI.
 2. Once the GUI is open, click the network icon in the upper right-hand corner, and select your WiFi network. Enter the password at the prompt, and connect.
 3. Assuming the WiFi has connected successfully, click 'Menu' on the upper left and select 'Shutdown', then select the 'Logout' or 'Exit to command line', and press 'Ok'.
 
+### 2.1 Install Openframe
 
-### 2.3 Install Node.js
+In the command line, type: `bash -c “$(curl http://openframe.io/install.sh)"` 
 
-Download Node.js source:  
-##### For Raspberry Pi 2 Model B
-
-Type the following:  
-`wget https://nodejs.org/dist/v4.3.0/node-v4.3.0-linux-armv7l.tar.xz`  
-`tar -xf node-v4.3.0-linux-armv7l.tar.xz`  
-`cd node-v4.3.0-linux-armv7l`  
+The installation takes around 10-15 minutes.
 
 
-##### For Raspberry Pi Model A, B, B+ and Compute Module
-
-Type the following:  
-`wget https://nodejs.org/dist/v4.3.0/node-v4.3.0-linux-armv6l.tar.xz`  
-`tar -xf node-v4.3.0-linux-armv6l.tar.xz`  
-`cd node-v4.3.0-linux-armv6l` 
-
-__
-
-After installing Node.js, copy to /usr/local:  
-`sudo cp -R * /usr/local/`
-
-And setup the permissions for npm to work globally:  
-`sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}`
-
-### 2.4 Disable screensaver
-
-Type on terminal: 
-`sudo apt-get install x11-xserver-utils`
-
-Then `cd /home/pi` and `touch .xinitrc`.
-
-Edit the .xinitrc file by typing `nano .xinitrc`, and add these three lines:
-```
-xset s off 
-xset -dpms 
-xset s noblank 
-```
-
-Save the file by doing 'Ctrl+X', then 'Y' and 'Enter' to save the changes.
-
-### 2.5 Install Openframe
-
-You should now be able to install Openframe! 
-
-`npm install -g openframe`
-
-The installation might take quite some time since it will be upgrading a number of packages.
-
-
-### 2.6 Frame configuration (optional)
-
-#### Change the rotation of the display
-
-Most displays are landscape by default. To use a portrait orientation, edit the Raspberry Pi configuration file:
-
-`sudo nano /boot/config.txt`
-
-and add at the end:
-
-```
-display_rotate=1
-```
-
-This will rotate the display by 90° counterclockwise. Use `2` for 180°, or `3` for 270°.
-
-
-#### Add a timer
-
-If you want your frame to go to sleep at certain hours, edit crontab:
-
-`crontab -e`
-
-and add at the end of the file:
-
-```
-00 23 * * * vcgencmd display_power 0   
-30 7 * * * vcgencmd display_power 1
-```
-
-This will turn OFF the display of the frame at 23:00, and turn it ON at 7:30 in the morning. Change the values for different times. [Learn more](http://www.adminschoice.com/crontab-quick-reference) about crontab to setup different timer for different days of the week.
-
-
-### 2.7 Start the frame
+### 2.2 Start the frame
 
 Ready? Just type:
 
@@ -133,8 +55,10 @@ Ready? Just type:
 If it's the first time you start the frame, it will ask you for your username, password and a name for this frame.
 
 You're now ready to start displaying artwork!
-	
 
+(to go back to Terminal, do Ctrl+C.)
+(we recommend setting a timer so the frame goes to sleep at night. See how here)
+	
 
 ## 3. Display artwork
 
@@ -144,6 +68,8 @@ You're now ready to start displaying artwork!
 * You can also push artwork from the Stream (artwork uploaded by other users).
 
 (If you'll be using your phone, we recommend [adding the website to your homescreen](http://lifehacker.com/5809338/add-web-site-bookmarks-to-your-iphones-homescreen)).
+
+
 
 
 ### 3.1 Formats
@@ -212,6 +138,36 @@ See this [Openframe extension example](https://github.com/OpenframeProject/Openf
 
 ## 5. Other
 
-### 5.1 Adding a manager to a frame you own
+### 5.1 Add a timer
+
+If you want your frame to go to sleep at certain hours, edit crontab:
+
+`crontab -e`
+
+and add at the end of the file:
+
+```
+00 23 * * * vcgencmd display_power 0   
+30 7 * * * vcgencmd display_power 1
+```
+
+This will turn OFF the display of the frame at 23:00, and turn it ON at 7:30 in the morning. Change the values for different times. [Learn more](http://www.adminschoice.com/crontab-quick-reference) about crontab to setup different timer for different days of the week.
+
+5.2 Change the rotation of the display
+
+If you want to change the orientation from what has been set during the installation, edit the Raspberry Pi configuration file:
+
+`sudo nano /boot/config.txt`
+
+and edit/add the line:
+
+```
+display_rotate=1
+```
+
+`0` is the display default (landscape). `1` will rotate the display by 90° counterclockwise. Use `2` for 180°, or `3` for 270°.
+
+
+### 5.3 Adding a manager to a frame you own
 
 If you're a frame *owner* (i.e. you've created it using your username) you can add other users as *managers*. Managers will see another frame in their list of frames, and will be able to push artwork to it. They cannot edit the frame settings or delete it.
