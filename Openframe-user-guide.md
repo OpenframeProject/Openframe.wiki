@@ -58,7 +58,7 @@ If it's the first time you start the frame, it will ask you for your username, p
 
 You're now ready to start displaying artwork!
 
-(to go back to Terminal, do Ctrl+C.)
+(to go back to Terminal, do Ctrl+C.)  
 (we recommend setting a timer so the frame goes to sleep at night. See how [here](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#51-add-a-timer))
 	
 
