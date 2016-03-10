@@ -7,7 +7,7 @@ Go to [openframe.io/create-account](http://openframe.io/create-account) to creat
   
 ## 2. Setup a frame
 
-Although technically it can run on any computer, Openframe is developed for the Raspberry Pi. If you already have a Raspberry Pi with Noobs installed and WiFi connected, jump to step [2.1 Install Openframe](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#21-install-openframe).
+Although technically it can run on any computer, Openframe is developed for the Raspberry Pi.
 
 ##### Requirements
 
@@ -22,6 +22,8 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 
 
 ### 2.0 Initial setup
+
+>If you already have a Raspberry Pi with Noobs installed and WiFi connected, jump to step [2.1 Install Openframe](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#21-install-openframe).
 
 1. Insert the SD card, WiFi dongle, and connect the monitor, keyboard and mouse.
 2. Plug in the Pi, and follow the directions on screen, selecting Rasbian.
@@ -57,7 +59,7 @@ If it's the first time you start the frame, it will ask you for your username, p
 You're now ready to start displaying artwork!
 
 (to go back to Terminal, do Ctrl+C.)
-(we recommend setting a timer so the frame goes to sleep at night. See how here)
+(we recommend setting a timer so the frame goes to sleep at night. See how [here](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#51-add-a-timer))
 	
 
 ## 3. Display artwork
