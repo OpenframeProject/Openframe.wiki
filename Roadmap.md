@@ -6,7 +6,7 @@ More a list of TODOs than a Roadmap, but here are a number of items that are on 
 - Install/remove extensions from app
 - Specify custom format when adding artwork
 - Update frame software from app
-- Add full artwork preview on image zoom, including artwork details (description, author info, etc.)
+- Add full artwork preview on image zoom, including artwork details
 - Add description field for artworks
 - Associate artworks with 'author' user
 - Public User/Artist profile pages
