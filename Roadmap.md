@@ -1,4 +1,4 @@
-More a list of TODOs than a Roadmap, but here are a number of items that are on the horizon (in no particular order):
+More of a TODO list than a Roadmap, but here are a number of items that are on the horizon (in no particular order):
 
 ### Web App
 - Update frame settings from app (timer, brightness, etc)
@@ -25,6 +25,8 @@ More a list of TODOs than a Roadmap, but here are a number of items that are on 
 - Create an Openframe-ready disk image for easy setup
 - Boot to openframe
 - Custom 3D-printable power plug adaptor for display and RPi power
+- Hide terminal output while openframe is running
+- Smooth transitions between artwork
 
 ### Documentation
 - API documentation
