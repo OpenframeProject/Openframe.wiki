@@ -4,16 +4,18 @@ More a list of TODOs than a Roadmap, but here are a number of items that are on 
 - Update frame settings from app (timer, brightness, etc)
 - Turn on/off frame display from app
 - Install/remove extensions from app
+- Specify custom format when adding artwork
 - Update frame software from app
-- Add full artwork preview on image zoom, including artwork details
-- Add description for artworks
+- Add full artwork preview on image zoom, including artwork details (description, author info, etc.)
+- Add description field for artworks
 - Associate artworks with 'author' user
-- Search / filter artwork
+- Public User/Artist profile pages
+- Search/filter artwork
 - Create and subscribe to artwork channels
 - Allow users to have multiple collections (tags)
 
 ### Extensions
-- Better documentation on creating / installing plugins
+- Better documentation on creating/installing extensions
 - Example hardware UI extension
 - Example sensor artwork extension
 - Animated GIF extension
@@ -32,4 +34,4 @@ More a list of TODOs than a Roadmap, but here are a number of items that are on 
 - Building a frame tutorial
 
 ### Misc
-- Unit / functional tests
+- Unit/functional tests
