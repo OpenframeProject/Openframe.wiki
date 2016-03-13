@@ -43,7 +43,7 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 
 ### 2.1 Install Openframe
 
-In the command line, type: `bash -c “$(curl http://openframe.io/install.sh)"` 
+In the command line, type: `bash -c "$(curl http://openframe.io/install.sh)"` 
 
 The installation takes around 10-15 minutes. Follow the instructions at the end of the installation, you may need to restart the RPi.
 
