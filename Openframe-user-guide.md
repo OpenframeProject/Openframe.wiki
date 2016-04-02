@@ -1,4 +1,8 @@
-> Friendly disclaimer: This project is under active development; we cannot promise everything will work 100%. Feedback and pull requests are welcome :)
+### A quick note before you start...
+
+This project is in an early state, and is under active development — we cannot promise everything will work 100%. Feedback and contributions are welcome! 
+
+**Please post questions to the [Google Group](https://groups.google.com/forum/#!forum/openframeio) so that others may benefit!** Specific software bugs can be submitted as Github issues in the appropriate repo.
 
 ## 1. Create a user account
 
