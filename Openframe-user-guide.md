@@ -27,7 +27,7 @@ If you're looking for a starter pack, this would work well: [Starter pack](http:
 
 ### 2.0 Initial setup
 
->If you already have a Raspberry Pi setup with WiFi connected, jump to step [2.1 Install Openframe](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#21-install-openframe).
+>If you already have a Raspberry Pi setup with WiFi connected, jump to step [2.1 Install Openframe](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#21-install-openframe). People have reported issues using Raspbian Wheezy — we recommend using Jessie (from the latest NOOBS).
 
 1. Insert the SD card, WiFi dongle, and connect the monitor, keyboard and mouse.
 2. Plug in the Pi, and follow the directions on screen, selecting Rasbian.
