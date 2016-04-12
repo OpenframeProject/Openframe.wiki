@@ -62,7 +62,7 @@ If it's the first time you start the frame, it will ask you for your username, p
 
 You're now ready to start displaying artwork!
 
-(While Openframe is running, you can exit with Ctrl+C.)  
+(While Openframe is running, you can exit with Ctrl+C, or Ctrl+W in web artworks)  
 (We recommend setting a timer so the frame goes to sleep at night. See how [here](https://github.com/OpenframeProject/Openframe/wiki/Openframe-user-guide#51-add-a-timer))
 	
 
@@ -183,3 +183,13 @@ If you're a frame *owner* (i.e. you've created it using your username) you can a
 A frame can be reset to its default state — that is, a blank frame instance not yet attached to any particular account — by passing the `-r` flag at startup (i.e. `openframe -r`). This will erase the user and frame data stored on the RPi, and will prompt you once again for your username, password, and a name for the frame. Once a frame is reset, it's previous state cannot be restored (though this is generally not an issue... you'll just need to start pushing artwork to the new frame).
 
 Resetting a frame will _not_ remove it from your frame list in the web app; you will need to remove the instance of the old frame manually via the UI, under the frame's settings.
+
+### 5.5 Updating Openframe
+
+If you've already installed Openframe via the install script above, you can update the package using NPM directly:
+
+```
+npm install -g openframe
+```
+
+This will pull in the latest changes to the frame controller. We will also continue to make improvements to the install script itself —- you can re-install from scratch simply by re-running the install script.
