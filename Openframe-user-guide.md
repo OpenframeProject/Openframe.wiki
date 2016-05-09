@@ -58,7 +58,7 @@ Ready? Just type:
 
 `openframe`
 
-If it's the first time you start the frame, it will ask you for your username, password and a name for this frame.
+If it's the first time you start the frame, it will ask you for your username, a name for this frame, and if you want to boot into openframe automatically when the Pi starts. If you choose to autoboot (the default), holding 'n' during startup of the Pi will bring you to the command line instead of launching openframe.
 
 You're now ready to start displaying artwork!
 
