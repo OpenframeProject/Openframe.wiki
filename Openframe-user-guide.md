@@ -112,7 +112,7 @@ The artwork will be available as long as the content in the URL is available.
 
 ## 4. Extensions
 
-Openframe provides a baseline functionality that can be extended with extensions. An extension (aka plugin) may be created to support a new artwork format, to add interactivity to the frame, etc.
+Openframe provides a baseline functionality that can be extended with extensions. An extension may be created to support a new artwork format, to add interactivity to the frame, etc.
 
 ```
 extensions
@@ -120,6 +120,7 @@ extensions
           /images (installed by default, displays image-based artwork)
           /websites (installed by default, displays web-based artwork)
           /shaders (installed by default, displays shader-based artwork)
+          /videos (installed by default, displays video-based artwork)
 (coming soon)
           /gifs (installed by default, displays gif-based artwork)
           /GPIO (supports GPIO pin communication for the frame and artwork)
@@ -136,11 +137,13 @@ extensions
 
 ### 4.2 How to create an extension
 
-> Documentation coming soon!
+> More documentation coming soon!
 
-See this [Openframe extension example](https://github.com/OpenframeProject/Openframe-ExtensionExample) for a bit more info about creating an extension for Openframe.
+Extension are node modules which export an instance of the [Extension](https://github.com/OpenframeProject/Openframe-Extension) class. The README for the Extension repo gives a bit of information about how Extensions work, and how to create them.
 
+If you're interested, take a look at the extensions that are installed by default ([openframe-image](https://github.com/OpenframeProject/Openframe-Image), [openframe-website](https://github.com/OpenframeProject/Openframe-Website), [openframe-glslviewer](https://github.com/OpenframeProject/Openframe-glslViewer), and [openframe-video](https://github.com/OpenframeProject/Openframe-Video)) to get a sense of how they work in practice.
 
+Keep in mind that Openframe is still in an early alpha state, and the way extensions are created and loaded will continue to evolve and improve!
 ## 5. Other
 
 ### 5.1 Add a timer
