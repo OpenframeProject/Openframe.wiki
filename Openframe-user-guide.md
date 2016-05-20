@@ -104,6 +104,10 @@ When adding new artwork, you can set it to be private (default) or public:
 * **Private**: it will be added to your collection.
 * **Public**: it will be added your Collection and to the Stream, everyone with a frame will be able to display it.
 
+##### Adding Shader Artwork
+
+Shaders can be added via the [Book of Shaders Editor](http://editor.thebookofshaders.com/). Create your shader, then select Export -> [o] in the top menu. This will add the shader to your collection. 
+
 ### 3.4 Rights
 
 Openframe doesn't store any artwork. Frames fetch artwork directly form the provided URL each time it's required to display it. Make sure you have the rights to the artwork you add and display using Openframe.
