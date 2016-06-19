@@ -19,13 +19,13 @@ More of a TODO list than a Roadmap, but here are a number of items that are on t
 - Example hardware UI extension
 - Example sensor artwork extension
 - Animated GIF extension
-- OpenMax (Video) extension
+- ~~OpenMax (Video) extension~~
 
 ### Frame
 - Create an Openframe-ready disk image for easy setup
-- Boot to openframe
+- ~~Boot to openframe~~
 - Custom 3D-printable power plug adaptor for display and RPi power
-- Hide terminal output while openframe is running
+- ~~Hide terminal output while openframe is running~~
 - Smooth transitions between artwork
 
 ### Documentation
