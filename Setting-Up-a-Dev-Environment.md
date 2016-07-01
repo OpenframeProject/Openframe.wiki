@@ -38,7 +38,7 @@ As a quick test, you can run the Openframe from the source code and make sure it
 
 ### NPM Link the Extensions
 
-Just a reminder: Extensions are just Node packages, following standard NPM package practices. They are specified by their NPM package name, as defined in the `package.json` file.
+Extensions are just Node packages, following standard NPM package practices. They are specified by their NPM package name, as defined in the `package.json` file.
 
 If you are indeed working on extensions, you need to make sure that the local version of Openframe you're running is pulling in the local versions of the extensions. As this is a common need when developing inter-dependent projects, NPM provides a handy way of managing this. You'll use [NPM's link command](https://docs.npmjs.com/cli/link) to create a global symlink for the dependencies, then use it again to tell the dependent project to use the symlinked version.
 
