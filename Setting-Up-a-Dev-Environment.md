@@ -12,7 +12,7 @@ This guide is for people developing on the Raspberry Pi. Here we'll describe set
 6. In the Openframe repo, run `npm start`. Now Openframe is running from the source code, using the source code of the extensions.
 7. Get to work. You can SSH into the Pi and edit files directly there, or use Samba to mount the files on your computer and work on them with your favorite editor.
 
-## The Full Story
+## The Long Version
 
 ### Create an Openframe SD Card
 
