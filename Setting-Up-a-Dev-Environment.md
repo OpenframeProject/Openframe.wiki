@@ -1,6 +1,6 @@
 If you're planning to hack on Openframe, you'll want to set up a dev environment which makes it easy to update code and see the results right away. Openframe uses familiar tools like GitHub, Node, and NPM, and we'll use some standard development practices of these tools to get setup.
 
-Here we'll describe setting up an environment suitable for working on the [Openframe frame controller](https://github.com/OpenframeProject/Openframe) and modifying or developing new extensions. This setup will still use the public Openframe server, so you can use your account at [openframe.io](http://openframe.io) to add and push artwork to your modified frame.
+This guide is for people developing on the Raspberry Pi. Here we'll describe setting up an environment suitable for working on the [Openframe frame controller](https://github.com/OpenframeProject/Openframe) and modifying or developing new extensions. This setup will still use the public Openframe server, so you can use your account at [openframe.io](http://openframe.io) to add and push artwork to your modified frame.
 
 ## TL;DR
 
