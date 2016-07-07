@@ -185,7 +185,7 @@ display_rotate=1
 If you're a frame *owner* (i.e. you've created it using your username) you can add other users as *managers*. Managers will see another frame in their list of frames, and will be able to push artwork to it. They cannot edit the frame settings or delete it.
 
 
-### 5.4 Reseting a frame
+### 5.4 Resetting a frame
 
 A frame can be reset to its default state — that is, a blank frame instance not yet attached to any particular account — by passing the `-r` flag at startup (i.e. `openframe -r`). This will erase the user and frame data stored on the RPi, and will prompt you once again for your username, password, and a name for the frame. Once a frame is reset, it's previous state cannot be restored (though this is generally not an issue... you'll just need to start pushing artwork to the new frame).
 
