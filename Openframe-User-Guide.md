@@ -15,7 +15,7 @@ Although technically it can run on any computer, Openframe is developed for the 
 
 ##### Requirements
 
-* Raspberry Pi 1, 2, or 3(!) w/ power adaptor
+* Raspberry Pi 1, 2, or 3 w/ power adaptor
 * HDMI monitor (or any monitor with an HDMI adaptor)
 * SD card pre-flashed w/ [NOOBS](https://www.raspberrypi.org/help/noobs-setup/)
 * WiFi dongle
